@@ -39,7 +39,7 @@ Nessuna risorsa viene caricata da domini esterni: coerente con la cookie policy 
 
 | File | A cosa serve |
 |---|---|
-| `_headers` | Intestazioni HTTP di Cloudflare Pages: CSP (solo questo dominio; l'unico script inline è ammesso col suo hash), HSTS, niente iframe, nosniff, Referrer/Permissions-Policy, cache di `assets/`, `noindex` sugli indirizzi `*.pages.dev` e su `prova-torre` |
+| `_headers` | Intestazioni HTTP di Cloudflare Pages: CSP (solo questo dominio; l'unico script inline è ammesso col suo hash), HSTS, niente iframe, nosniff, Referrer/Permissions-Policy, cache di `assets/`, `noindex` sugli indirizzi `*.pages.dev` |
 | `_redirects` | `index-piazza` → home; `README.md`, `BRIEF.md`, `functions/` non pubblici; `/security.txt` → `/.well-known/security.txt` |
 | `robots.txt` | Tutto aperto (anche ai crawler AI), tranne `/api/` |
 | `sitemap.xml` | Indirizzi senza `.html`, come li serve Cloudflare (che porta `/pagina.html` a `/pagina` con un 308) |

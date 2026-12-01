@@ -10,7 +10,7 @@
   if (JUMP !== null) history.scrollRestoration = 'manual';
 
   /* luce dell'ora: di giorno la piazza al sole, dalle 18 alle 7 i portici illuminati */
-  var hero = document.querySelector('.hero:not(.torre)'), torre = document.querySelector('.torre');
+  var hero = document.querySelector('.hero');
   if (hero) {
     // l'ora la decide lo script in testa (classe html.sera), così la foto giusta è già scelta al primo disegno
     var notte = root.classList.contains('sera');
@@ -38,9 +38,6 @@
     var t = hero.querySelectorAll('[data-in]');
     gsap.fromTo(t, { y: 28, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 1.1, ease: EASE, stagger: 0.09, delay: 0.2 });
   }
-
-  /* prova: la testata col Torrione scorre con la pagina (CSS) e il titolo si dissolve da site.js; qui solo l'entrata */
-  if (torre) gsap.fromTo(torre.querySelectorAll('[data-in]'), { y: 28, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 1.1, ease: EASE, stagger: 0.09, delay: 0.2 });
 
   /* entrate: nelle pagine senza [data-in] scelgo io i pezzi di ogni sezione */
   var AUTO = '.phero__card > *, .servizio__art, .servizio h2, .servizio .prose > *, .colonne .prose > *, .aree a, .citazione p, .chiudi__testo > *, .chiudi__rec, .rec-list > div, .form, .legal .narrow > *';

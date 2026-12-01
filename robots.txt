@@ -1,7 +1,7 @@
 # D'Amico & Partners — www.damicoandpartners.it
 # Tutto il sito è pubblico e indicizzabile, compresi i crawler dei motori AI
 # (GPTBot, ClaudeBot, PerplexityBot, Google-Extended...): servono a comparire
-# nelle risposte degli assistenti. Le pagine da non indicizzare (404, prova-torre)
+# nelle risposte degli assistenti. Le pagine da non indicizzare (404)
 # lo dicono con <meta name="robots" content="noindex">: per leggerlo il crawler
 # deve poterle scaricare, quindi NON vanno vietate qui.
 

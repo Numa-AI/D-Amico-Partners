@@ -34,5 +34,3 @@ https://:project.pages.dev/*
 https://:version.:project.pages.dev/*
   X-Robots-Tag: noindex
 
-/prova-torre*
-  X-Robots-Tag: noindex
