@@ -22,7 +22,7 @@
   <link rel="preload" href="assets/fonts/eb-garamond.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
   <script>(function(d){if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('anim');setTimeout(function(){if(!window.gsap)d.classList.remove('anim')},3000)}try{var h=+new Intl.DateTimeFormat('it-IT',{hour:'numeric',hour12:false,timeZone:'Europe/Rome'}).format(new Date());if(h>=18||h<7)d.classList.add('sera')}catch(e){}})(document.documentElement)</script>
-  <link rel="stylesheet" href="assets/css/style.css?v=20261216">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261216d">
   <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
@@ -205,20 +205,27 @@
   </section>
 
   <section class="gente" id="team" aria-labelledby="pers-t">
-    <div class="wrap">
-      <div class="gente__testa"><h2 id="pers-t" data-in>Il team</h2></div>
+    <div class="wrap gente__in">
+      <div class="gente__testa" data-in><div><p class="gente__eti">Le persone dello studio</p><h2 id="pers-t">Il team</h2><p>Commercialisti, revisori e avvocati che lavorano insieme dal 2004, a Brescia. Ogni incarico è seguito da un partner, affiancato dai professionisti dello studio.</p></div></div>
       <ul class="gente__lista">
         <li data-in><div><p class="gente__ruolo">Fondatore</p><h3><span class="tit">dott.</span> Fulvio D’Amico</h3><p>Dottore commercialista e revisore legale</p></div></li>
         <li data-in><div><p class="gente__ruolo">Advisory</p><h3><span class="tit">avv.</span> Simone D’Amico</h3><p>Avvocato, cofondatore di D’Amico &amp; Partners Advisory</p></div></li>
         <li data-in><div><p class="gente__ruolo">Advisory</p><h3><span class="tit">dott.</span> Giammaria D’Amico</h3><p>Dottore commercialista e revisore legale, cofondatore di D’Amico &amp; Partners Advisory</p></div></li>
       </ul>
-      <ul class="gente__staff">
-        <li data-in><h3><span class="tit">dott.ssa</span> Letizia Micheli</h3><p>Dottore commercialista e revisore legale</p></li>
-        <li data-in><h3><span class="tit">dott.ssa</span> Sharon Locatelli</h3></li>
-        <li data-in><h3><span class="tit">dott.ssa</span> Elisa Legrenzi</h3></li>
-        <li data-in><h3><span class="tit">dott.ssa</span> Alessandra Zeni</h3></li>
-        <li data-in><h3><span class="tit">dott.ssa</span> Camilla Paletti</h3></li>
+      <div class="gente__studio">
+        <div data-in><h3>Professionisti dello studio</h3><p>Lavorano a fianco dei partner su ogni incarico, dall’analisi alla gestione operativa.</p></div>
+      <ul class="gente__staff" data-in>
+        <li><h3><span class="tit">dott.ssa</span> Letizia Micheli</h3><p>Dottore commercialista e revisore legale</p></li>
+        <li><h3><span class="tit">dott.ssa</span> Sharon Locatelli</h3></li>
+        <li><h3><span class="tit">dott.ssa</span> Elisa Legrenzi</h3></li>
+        <li><h3><span class="tit">dott.ssa</span> Alessandra Zeni</h3></li>
+        <li><h3><span class="tit">dott.ssa</span> Camilla Paletti</h3></li>
       </ul>
+      </div>
+      <div class="gente__invito" data-in>
+        <div><p>Volete parlarne con uno di noi?</p><p>Un primo incontro, senza impegno, con il partner più vicino alla vostra operazione.</p></div>
+        <a class="btn btn--bianco" href="contatti">Richiedi un incontro</a>
+      </div>
     </div>
   </section>
 
