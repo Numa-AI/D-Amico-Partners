@@ -242,6 +242,8 @@ html.sera .hero__luce .giorno, html:not(.sera) .hero__luce .sera{ display:none; 
 .stampa__lista h3{ font-size:clamp(1.3rem,1.1rem + .45vw,1.6rem); line-height:1.2; color:var(--notte); }
 .stampa__lista p:not(.stampa__fonte){ font-size:var(--step-small); line-height:1.5; color:var(--soft); }
 .stampa__lista .tlink{ margin-top:auto; padding-top:.5rem; align-self:flex-start; font-size:var(--step-small); }
+.stampa__tutti{ display:inline-block; margin-top:clamp(2rem,4vw,3rem); }
+.stampa__nota{ margin-top:clamp(2.5rem,5vw,4rem); max-width:60ch; font-size:var(--step-small); color:var(--soft); }
 @media (max-width:1099px){ .stampa__lista{ grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (max-width:640px){ .stampa__lista{ grid-template-columns:1fr; } }
 
