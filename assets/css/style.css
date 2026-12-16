@@ -592,7 +592,20 @@ main{ position:relative; background:var(--carta); }
 .servizio .prose h3:first-child{ margin-top:0; }
 .servizio .prose h3 + p{ margin-top:0; font-size:inherit; }
 .prose a:not(.btn):not(.tlink){ text-decoration:underline; text-decoration-color:var(--ottone); text-underline-offset:.18em; }
-.faq h3{ font-family:var(--sans) !important; font-weight:600; font-size:1.12rem !important; }
+/* FAQ a fisarmonica */
+.faq .prose{ border-top:1px solid var(--ottone); }
+.faq details{ border-bottom:1px solid var(--ottone); }
+.faq summary{ list-style:none; cursor:pointer; display:flex; align-items:center; justify-content:space-between; gap:1.5rem; padding:1.15rem 0; }
+.faq summary::-webkit-details-marker{ display:none; }
+.faq summary::after{ content:""; flex:none; width:14px; height:14px; background:linear-gradient(var(--ottone),var(--ottone)) center/100% 1.5px no-repeat,linear-gradient(var(--ottone),var(--ottone)) center/1.5px 100% no-repeat; transition:transform .3s var(--ease); }
+.faq details[open] summary::after{ transform:rotate(45deg); }
+.faq summary:focus-visible{ outline:2px solid var(--ottone); outline-offset:4px; }
+.servizio.faq .prose h3{ font-family:var(--sans); font-weight:600; font-size:1.12rem !important; line-height:1.35; margin:0; }
+.faq summary:hover h3{ color:var(--soft); }
+.faq details p{ margin:0; padding:0 2.5rem 1.3rem 0; font-size:inherit !important; line-height:1.6; }
+.faq details[open] p{ animation:faqApri .35s var(--ease); }
+@keyframes faqApri{ from{ opacity:0; transform:translateY(-4px); } to{ opacity:1; transform:none; } }
+@media (prefers-reduced-motion:reduce){ .faq details[open] p{ animation:none; } .faq summary::after{ transition:none; } }
 @media (max-width:899px){
   .servizio--sola{ grid-template-areas:"head head" "body body"; }
   .servizio .prose h3{ font-size:1.3rem !important; }
