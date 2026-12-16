@@ -578,3 +578,23 @@ main{ position:relative; background:var(--carta); }
 .chiudi__rec a{ text-decoration:none; transition:color .25s; }
 .chiudi__rec a:hover{ color:var(--ottone-2); }
 @media (max-width:899px){ .chiudi__in{ grid-template-columns:minmax(0,1fr); row-gap:clamp(2rem,6vw,2.5rem); } .chiudi__in::before{ margin-bottom:-.75rem; } .chiudi__icona{ width:50px; padding:12px; } }
+
+/* Pagine di approfondimento: elenchi, sottotitoli, FAQ */
+.prose ul,.prose ol{ margin:1.1em 0 0; padding-left:1.3em; }
+.prose ul{ list-style:disc; }
+.prose ol{ list-style:decimal; }
+.servizio--sola .prose{ max-width:74ch; }
+.prose li + li{ margin-top:.45em; }
+.prose ul li::marker{ color:var(--ottone); }
+.prose ol li::marker{ color:var(--ottone); font-weight:600; }
+.prose ul + p,.prose ol + p{ margin-top:1.1em; }
+.servizio .prose h3{ font-family:var(--display); font-size:1.45rem !important; line-height:1.2; margin:1.8em 0 .45em; }
+.servizio .prose h3:first-child{ margin-top:0; }
+.servizio .prose h3 + p{ margin-top:0; font-size:inherit; }
+.prose a:not(.btn):not(.tlink){ text-decoration:underline; text-decoration-color:var(--ottone); text-underline-offset:.18em; }
+.faq h3{ font-family:var(--sans) !important; font-weight:600; font-size:1.12rem !important; }
+@media (max-width:899px){
+  .servizio--sola{ grid-template-areas:"head head" "body body"; }
+  .servizio .prose h3{ font-size:1.3rem !important; }
+}
+.prose .approfondisci{ margin-top:1.6em; line-height:2.1; }
