@@ -611,3 +611,4 @@ main{ position:relative; background:var(--carta); }
   .servizio .prose h3{ font-size:1.3rem !important; }
 }
 .prose .approfondisci{ margin-top:1.6em; line-height:2.1; }
+.phero__fonte{ margin-top:1.25rem; font-size:.875rem; letter-spacing:.02em; opacity:.7; }
