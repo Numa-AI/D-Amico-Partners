@@ -19,7 +19,7 @@
   --step-head:clamp(2rem,1.3rem + 2.6vw,3.75rem);
   --step-display:clamp(3.4rem,1rem + 8.6vw,10.5rem);
   --g:clamp(16px,2.2vw,32px); --gap:clamp(12px,1.6vw,24px); --hh:68px;
-  --sec:clamp(96px,12vw,200px);
+  --sec:clamp(80px,8vw,128px); /* margine sopra e sotto le sezioni: era fino a 200 px, troppo vuoto sugli schermi larghi */
   --ease:cubic-bezier(.22,1,.36,1);
 }
 @media (min-width:1024px){ :root{ --hh:80px; } }
