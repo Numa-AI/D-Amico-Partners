@@ -55,6 +55,8 @@ h3{ font-size:clamp(1.75rem,1.2rem + 1.8vw,3rem); line-height:1; }
 @media (max-width:899px){ .grid{ grid-template-columns:minmax(0,1fr); } .grid > *{ grid-column:1 / -1 !important; } }
 .sec{ padding:var(--sec) 0; }
 .sec--pietra{ background:var(--pietra); }
+/* due sezioni bianche di fila: il vuoto lo dà già il fondo della prima, la seconda non ne aggiunge altro (prima erano 400 px) */
+.sec:not(.sec--pietra):not(.sec--notte) + .sec:not(.sec--pietra):not(.sec--notte){ padding-top:0; }
 .sec--notte{ background:var(--notte); color:#fff; }
 .sec--notte .soft{ color:var(--notte-ink); }
 
