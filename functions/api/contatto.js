@@ -58,6 +58,7 @@ export async function onRequestPost({ request, env }) {
       subject: `Richiesta di incontro dal sito: ${d.name}`,
       htmlContent: html,
       textContent: text,
+      tags: ['modulo-sito'], // per contare le richieste in Brevo (Statistiche → Transazionali, filtro per tag)
     }),
   });
   if (!r.ok) {
